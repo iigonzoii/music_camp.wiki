@@ -1,4 +1,4 @@
-## Landing Page/Search
+## Landing Page
 <img width="979" alt="Screenshot 2024-07-27 at 4 04 31 PM" src="https://github.com/user-attachments/assets/dea5a74f-7132-4b34-ac98-aff4e6aaf0b7">
 
 
