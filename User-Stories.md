@@ -27,14 +27,20 @@
 
 
 ## Profile Page
-### "/:username"
-* Shows banner, profile picture, username, and collection of album(s) the user has bought
+### "/:username" 
+(if signed in user)
+* Shows _editable_ banner, profile picture, username, and collection of album(s) the user has bought
 
-### "/:username/wishlist"
+(if not signed in user)
+* shows banner, profile picture, username, and collection of albums the user _has made_
+
+### "/:username/wishlist" 
+(if signed in user)
 * Shows banner, profile picture, username, and collection of album(s) in the user's wishlist
 
 ### "/:username/following"
-* !!! shows the list of artists the user is following !!!
+(for all users)
+* shows the list of artists the user is following
 
 
 ## Products
@@ -47,8 +53,8 @@
 #### '/albums/:albumId'
 * shows item details including title, artist, cover image, tracks, description, release date, and tag(s).
 
-* !!! There is a review(s) block at the bottom where users can read, create, update, and delete reviews !!!
-* !!! You can add album to wishlist/shopping-cart !!!
+* There is a review(s) block at the bottom where users can read, create, update, and delete reviews 
+* You can add album to wishlist/shopping-cart 
 
 
 ### Shopping-Cart
