@@ -80,9 +80,8 @@ Returns the information about the current user that is logged in.
         "spotify": "",
         "instagram": "",
         "facebook": "",
-        "artistImageUrl": "",
-        "userImageUrl": ",
-        "headerImageUrl": "",
+        "profileImageUrl": ",
+        "bannerImageUrl": "",
         "backgroundImageUrl": "",
         "createdAt": "2021-11-19 20:39:36",
         "updatedAt": "2021-11-19 20:39:36"
@@ -199,9 +198,8 @@ user's information.
       "spotify": "",
       "instagram": "",
       "facebook": "",
-      "userImageUrl": "",
-      "artistImageUrl": "",
-      "headerImageUrl": "",
+      "profileImageUrl": "",
+      "bannerImageUrl": "",
       "backgroundImageUrl": ""
     }
     ```
@@ -303,7 +301,7 @@ Returns all the albums.
           "id": 1,
           "userId": 1,
           "title": "The Dark Side of the Moon",
-          "productTypeId": 1,
+          "type": "Digital",
           "coverImageUrl": "www.image.com",
           "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
           "producer": "Capitol Records",
@@ -342,7 +340,7 @@ Returns all the albums owned (created) by the current user.
           "id": 1,
           "userId": 1,
           "title": "The Dark Side of the Moon",
-          "productTypeId": 1,
+          "type": "Digital",
           "coverImageUrl": "www.image.com",
           "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
           "producer": "Capitol Records",
@@ -350,15 +348,15 @@ Returns all the albums owned (created) by the current user.
           "price": 9.99,
           "stock": 123,
           "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36"
+          "updatedAt": "2021-11-19 20:39:36",
         }
       ]
     }
     ```
 
-### Get details of a album from an id
+### Get details of an Album from an id
 
-Returns the details of a album specified by its id.
+Returns the details of an album specified by its id.
 
 - Require Authentication: false
 - Request
@@ -379,7 +377,7 @@ Returns the details of a album specified by its id.
       "id": 1,
       "userId": 1,
       "title": "The Dark Side of the Moon",
-      "productTypeId": 1,
+      "type": "Digital",
       "coverImageUrl": "www.image.com",
       "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
       "producer": "Capitol Records",
@@ -389,8 +387,25 @@ Returns the details of a album specified by its id.
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36",
       "numReviews": 5,
-      "AvgRating": 4.5,
-      "purchases": [
+      "avgRating": 4.5,
+      "Tracks": [
+        {
+          "id": 1,
+          "name": "Fragments of time",
+          "duration": 239
+        },
+        {
+          "id": 2,
+          "name": "Again",
+          "duration": 252
+        },
+        {
+          "id": 3,
+          "name": "Out of context",
+          "duration": 109
+        },
+      ],
+      "Purchases": [
         {
           "id": 1,
           "userId": 2,
@@ -402,15 +417,15 @@ Returns the details of a album specified by its id.
           "quantity": 1
         }
       ],
-      "Owner": {
+      "Artist": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith"
+        "userName": "Failsafe",
+        "profileImageUrl": "images/profiles/profile.png"
       }
     }
     ```
 
-- Error response: Couldn't find a album with the specified id
+- Error response: Couldn't find an album with the specified id
 
   - Status Code: 404
   - Headers:
@@ -423,7 +438,7 @@ Returns the details of a album specified by its id.
     }
     ```
 
-### Create a album
+### Create an Album
 
 Creates and returns a new album.
 
@@ -439,7 +454,7 @@ Creates and returns a new album.
     ```json
     {
       "title": "The Dark Side of the Moon",
-      "productTypeId": 1,
+      "type": "Digital",
       "coverImageUrl": "www.image.com",
       "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
       "producer": "Capitol Records",
@@ -462,6 +477,7 @@ Creates and returns a new album.
       "id": 1,
       "userId": 1,
       "title": "The Dark Side of the Moon",
+      "type": "Digital",
       "coverImageUrl": "www.image.com",
       "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
       "producer": "Capitol Records",
@@ -497,7 +513,7 @@ Creates and returns a new album.
     }
     ```
 
-### Edit a album
+### Edit an Album
 
 Updates and returns an existing album.
 
@@ -514,7 +530,7 @@ Updates and returns an existing album.
     ```json
     {
       "title": "The Dark Side of the Moon",
-      "productTypeId": 1,
+      "type": "Digital",
       "coverImageUrl": "www.image.com",
       "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
       "producer": "Capitol Records",
@@ -534,8 +550,8 @@ Updates and returns an existing album.
 
     ```json
     {
-      "title": "The Dark Side of the Moon",
-      "productTypeId": 1,
+      "title": "The Dark Side of the Moon",         
+      "type": "Digital",
       "coverImageUrl": "www.image.com",
       "description": "The Dark Side of the Moon is the eighth studio album by the English rock band Pink Floyd",
       "producer": "Capitol Records",
@@ -560,6 +576,7 @@ Updates and returns an existing album.
       "message": "Bad Request", //(or "Validation error")
       "errors": {
         "title": "Title Required",
+        "type": "Digital",
         "coverImageUrl": "Cover image Required",
         "description": "Description Required",
         "producer": "Producer Required",
@@ -584,7 +601,7 @@ Updates and returns an existing album.
     }
     ```
 
-### Delete a album
+### Delete an Album
 
 Deletes an existing album.
 
@@ -619,6 +636,144 @@ Deletes an existing album.
     ```json
     {
       "message": "album couldn't be found"
+    }
+    ```
+
+
+## TRACKS
+
+### Get all Tracks
+
+Returns all the tracks.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/tracks
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Tracks": [
+        {
+          "id": 1,
+          "name": "House of Self Undoing",
+          "albumId": 14,
+          "name": "House of Self Undoing",
+          "file": ""musicfiles/tracks/track1.mp3",
+          "duration": 180,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36"
+        }
+      ]
+    }
+    ```
+
+### Create a Track
+
+Creates and returns a new track for an album.
+
+- Require Authentication: true
+- Require proper authorization: album must belong to the current user
+
+- Request
+
+  - Method: POST
+  - URL: /api/albums/:albumId
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "name": "Fragments of time",
+      "file": "musicfiles/tracks/track1.mp3",
+      "duration": 203      
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "albumId": 1,
+      "name": "Fragments of Time",
+      "file": "musicfiles/tracks/track1.mp3",
+      "duration": 203,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+- Error Response: Body validation errors
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Bad Request", // (or "Validation error")
+      "errors": {
+        "name": "Track Name Required",
+        "file": "Music File Required",
+        "duration": "Track Duration Required,
+      }
+    }
+    ```
+
+
+### Delete a Track
+
+Deletes an existing track.
+
+- Require Authentication: true
+- Require proper authorization: track must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/tracks/:trackId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+- Error response: Couldn't find a track with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "track couldn't be found"
     }
     ```
 
