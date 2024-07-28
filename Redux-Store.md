@@ -28,7 +28,6 @@
     "allIds": ["track1", "track2", "track3"]
   },
 ```
-
 ###Reviews
 ```  "reviews": {
      "byId": {
@@ -55,7 +54,8 @@
         },
     },
     "allIds": ["review1", "review2", "review3"]
-  },```
+  },
+```
 
 ### Purchases
 ```  "purchases": {
@@ -80,7 +80,8 @@
         },
     },
     "allIds": ["purchase1", "purchase2", "purchase3"]
-  },```
+  },
+```
 
 ###Wishlist
 ```  "wishlist": {
@@ -102,7 +103,8 @@
         },
     },
     "allIds": ["wishlist1", "wishlist2", "wishlist3"]
-  },```
+  },
+```
 
 ###Shopping Cart
 ```  "shoppingCart": {
@@ -124,4 +126,5 @@
         },
     },
     "allIds": ["shoppingCart1", "shoppingCart2", "shoppingCart3"]
-  },```
+  },
+```
