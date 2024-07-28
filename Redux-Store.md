@@ -1,8 +1,7 @@
 
 
 ### Tracks
-```  
-
+```
   "tracks": {
      "byId": {
         "track1": {
@@ -32,8 +31,8 @@
 ```
 
 ###Reviews
-```  
 
+```
   "reviews": {
      "byId": {
         "review1": {
@@ -63,7 +62,8 @@
 ```
 
 ### Purchases
-```  
+
+```
   "purchases": {
      "byId": {
         "purchase1": {
@@ -90,8 +90,8 @@
 ```
 
 ###Wishlist
+
 ``` 
- 
   "wishlist": {
      "byId": {
         "wishlist1": {
