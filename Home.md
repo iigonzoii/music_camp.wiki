@@ -1295,9 +1295,9 @@ Return all the wishlist that the current user has made.
     }
     ```
 
-### Create a Wishlist item based on the album's id
+### Add an Album to Wishlist by Album id
 
-Create and return a new wishlist item specified by albumid.
+Create and return a new wishlist item specified by album id.
 
 - Require Authentication: true
 - Require proper authorization: album must NOT belong to the current user
@@ -1329,7 +1329,14 @@ Create and return a new wishlist item specified by albumid.
       "albumId": 1,
       "userId": 2,
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "updatedAt": "2021-11-19 20:39:36",
+      "Album": {
+        "title": "Motion",
+        "price": 15,
+      },
+      "Artist": {
+        "username": "Failsafe",
+      },
     }
 
 
@@ -1376,9 +1383,9 @@ Return all the shoppingCart items that the current user has made.
     }
     ```
 
-### Create a item for shoppingCart from a album based on the album's id
+### Add an Album to ShoppingCart by Album id
 
-Create and return a new purchase from a album specified by id.
+Create and return a new item in the shopping cart specified by id.
 
 - Require Authentication: true
 - Require proper authorization: album must NOT belong to the current user
@@ -1403,7 +1410,14 @@ Create and return a new purchase from a album specified by id.
       "userId": 2,
       "quantity": 2,
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "updatedAt": "2021-11-19 20:39:36",
+      "Album": {
+        "title": "Motion",
+        "price": 15,
+      },
+      "Artist": {
+        "username": "Failsafe",
+      },
     }
     ```
 
