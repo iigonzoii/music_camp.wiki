@@ -29,7 +29,7 @@
 ## Profile Page
 ### "/:username" 
 (if signed in user)
-* Shows _editable_ banner, profile picture, username, and collection of album(s) the user has bought
+* Shows _editable_ banner, profile picture, username, collection of album(s) the user has bought, and collection of album(s) the user has made
 
 (if not signed in user)
 * shows banner, profile picture, username, and collection of albums the user _has made_
