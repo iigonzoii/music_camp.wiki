@@ -1,4 +1,4 @@
-# `Music Camp`
+# `Music Camp Application`
 
 ## Database Schema Design
 
