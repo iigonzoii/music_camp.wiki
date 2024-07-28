@@ -1,4 +1,4 @@
-
+'''
 {
   "albums": {
      "byId": {
@@ -47,3 +47,4 @@
     },
     "allIds": ["album1", "album2", "album3"]
   }
+'''
