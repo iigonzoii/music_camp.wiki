@@ -1,3 +1,4 @@
+```json
 users: {
   byId: {
     "user1": {
@@ -48,5 +49,5 @@ users: {
   },
   allIds: ["user1", "user2", "user3"]
 };
-
+```
 
