@@ -30,8 +30,10 @@
     "allIds": ["track1", "track2", "track3"]
   },
 ```
+
 ###Reviews
 ```  
+
   "reviews": {
      "byId": {
         "review1": {
@@ -88,7 +90,8 @@
 ```
 
 ###Wishlist
-```  
+``` 
+ 
   "wishlist": {
      "byId": {
         "wishlist1": {
