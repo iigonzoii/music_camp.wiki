@@ -141,8 +141,8 @@
 ```
 ### Albums
 
-'''
 
+```
   "albums": {
      "byId": {
         "album1": {
@@ -190,4 +190,5 @@
     },
     "allIds": ["album1", "album2", "album3"]
   }
-'''
+}
+```
