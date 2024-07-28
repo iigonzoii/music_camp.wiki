@@ -1,6 +1,6 @@
-{
 
- ### Tracks
+
+### Tracks
 ```  "tracks": {
      "byId": {
         "track1": {
@@ -29,7 +29,7 @@
   },```
 
 ###Reviews
-  "reviews": {
+```  "reviews": {
      "byId": {
         "review1": {
            "id": 1,
@@ -54,10 +54,10 @@
         },
     },
     "allIds": ["review1", "review2", "review3"]
-  },
+  },```
 
-===Purchases
-  "purchases": {
+### Purchases
+```  "purchases": {
      "byId": {
         "purchase1": {
            "id": 148,
@@ -79,10 +79,10 @@
         },
     },
     "allIds": ["purchase1", "purchase2", "purchase3"]
-  },
+  },```
 
-===Wishlist
-  "wishlist": {
+###Wishlist
+```  "wishlist": {
      "byId": {
         "wishlist1": {
            "id": 5,
@@ -101,10 +101,10 @@
         },
     },
     "allIds": ["wishlist1", "wishlist2", "wishlist3"]
-  },
+  },```
 
-===Shopping Cart
-  "shoppingCart": {
+###Shopping Cart
+```  "shoppingCart": {
      "byId": {
         "shoppingCart1": {
            "id": 1,
@@ -123,6 +123,4 @@
         },
     },
     "allIds": ["shoppingCart1", "shoppingCart2", "shoppingCart3"]
-  },
-
-}```
+  },```
