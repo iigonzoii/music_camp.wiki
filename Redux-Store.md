@@ -2,7 +2,7 @@
 
 ### Tracks
 ```  
-{
+
   "tracks": {
      "byId": {
         "track1": {
@@ -133,5 +133,5 @@
     },
     "allIds": ["shoppingCart1", "shoppingCart2", "shoppingCart3"]
   },
-}
+
 ```
