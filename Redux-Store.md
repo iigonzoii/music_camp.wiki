@@ -30,7 +30,7 @@
   },
 ```
 
-###Reviews
+### Reviews
 
 ```
   "reviews": {
@@ -89,7 +89,7 @@
   },
 ```
 
-###Wishlist
+### Wishlist
 
 ``` 
   "wishlist": {
@@ -114,7 +114,7 @@
   },
 ```
 
-###Shopping Cart
+### Shopping Cart
 ```  
   "shoppingCart": {
      "byId": {
