@@ -5,6 +5,7 @@
 ![db schema](<./images/schemaV4.png>)
 `https://dbdiagram.io/d/Music-Camp-v4-66a6532d8b4bb5230e8dcf1f`
 ![music-camp-schemaV4](https://github.com/user-attachments/assets/f60c28b7-21a8-4c11-a91f-e4e3241504a0)
+`https://dbdiagram.io/d/Music-Camp-v4-66a6532d8b4bb5230e8dcf1f`
 
 `https://dbdiagram.io/d/Music-Camp-v4-66a6532d8b4bb5230e8dcf1f`
 
