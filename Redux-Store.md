@@ -33,7 +33,7 @@
 
 ### Reviews
 
-```
+```json
   "reviews": {
      "byId": {
         "review1": {
@@ -64,7 +64,7 @@
 
 ### Purchases
 
-```
+```json
   "purchases": {
      "byId": {
         "purchase1": {
@@ -92,7 +92,7 @@
 
 ### Wishlist
 
-``` 
+```json 
   "wishlist": {
      "byId": {
         "wishlist1": {
@@ -116,7 +116,7 @@
 ```
 
 ### Shopping Cart
-```  
+```json  
   "shoppingCart": {
      "byId": {
         "shoppingCart1": {
@@ -142,7 +142,7 @@
 ### Albums
 
 
-```
+```json
   "albums": {
      "byId": {
         "album1": {
@@ -195,7 +195,7 @@
 
 ### Users
 
-```
+```json
 users: {
   byId: {
     "user1": {
