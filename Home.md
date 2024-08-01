@@ -3,7 +3,7 @@
 ## Database Schema Design
 
 ![Music Camp v4](https://github.com/user-attachments/assets/041c8e0e-567c-48f3-919c-ed193dffdfec)
-`https://dbdiagram.io/d/Music-Camp-v4-66a6532d8b4bb5230e8dcf1f`
+[Music Camp v4](https://dbdiagram.io/d/Music-Camp-v4-66a6532d8b4bb5230e8dcf1f)
 
 ## API Documentation
 
