@@ -71,17 +71,15 @@ Returns the information about the current user that is logged in.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith",
-        "password":"secret",
         "bio": "",
         "website": "",
         "spotify": "",
         "instagram": "",
         "facebook": "",
-        "profileImageUrl": ",
+        "profileImageUrl": "",
         "bannerImageUrl": "",
         "backgroundImageUrl": "",
-        "createdAt": "2021-11-19 20:39:36",
+        "createdAt": "2021-11-19 20:39:36", _may not need timestamps_
         "updatedAt": "2021-11-19 20:39:36"
       }
     }
